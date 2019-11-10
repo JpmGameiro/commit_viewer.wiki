@@ -12,7 +12,20 @@ This Application accepts the following commands:
 
 In order to use it, you will need to follow this steps:
  
-    1. You need to have the latest version of [Node.js](https://nodejs.org/) installed
+    1. You need to have the latest version of Node.js installed
+    2. Clone the repository
+    3. Step into the project's directory(e.g. 'cd commit_viewer', if you're using the terminal console)
+    4. Type 'npm install' (terminal console)
+    5. You can run the tests we have, with the 'npm test' command (terminal console)
+    5. To start the Application, type 'node index.js' (terminal console)
+    6. Enjoy!
+
+    
+
+
+
+
+
 
 
 
